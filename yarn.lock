@@ -2497,46 +2497,46 @@ globjoin@^0.1.4:
   resolved "https://registry.npmjs.org/globjoin/-/globjoin-0.1.4.tgz"
   integrity sha1-L0SUrIkZ43Z8XLtpHp9GMyQoXUM=
 
-google-closure-compiler-java@^20261207.0.0:
-  version "20261207.0.0"
-  resolved "https://registry.yarnpkg.com/google-closure-compiler-java/-/google-closure-compiler-java-20261207.0.0.tgz#82a7c09640179421a81a904c00aa96bb69c8cf9b"
-  integrity sha512-i0ayZU1tIon0egMCE/LqIJ2bt3fuW82kbP6ptZGlmdG+Zu8M1v2ozC7yV19068UTZyv7KhBLkNHEVI+k/LttnA==
+google-closure-compiler-java@^20261214.0.0:
+  version "20261214.0.0"
+  resolved "https://registry.yarnpkg.com/google-closure-compiler-java/-/google-closure-compiler-java-20261214.0.0.tgz#0cedebd91953e67ac8541ebcd94af01b8a6dc420"
+  integrity sha512-S3c01jOMBks6NtXUL9LIUybrjZ/70X/cxBi8N2XYmoVU4wnwvVroAvAGIhOKKfHwUMyWubjYkGeDh4CKXDYWQw==
 
-google-closure-compiler-linux-arm64@^20261207.0.0:
-  version "20261207.0.0"
-  resolved "https://registry.yarnpkg.com/google-closure-compiler-linux-arm64/-/google-closure-compiler-linux-arm64-20261207.0.0.tgz#408adb446933c4591ea8771db40c06ef5a8a4c90"
-  integrity sha512-tDcgWqMXiLa2Nn/QR0hSkeEEWJXLRFiUXj94fUvkX0a3Ts6mB2WIFQv5wN/YJ4AXIN1eZrPwJ+KR/acGpCPNYw==
+google-closure-compiler-linux-arm64@^20261214.0.0:
+  version "20261214.0.0"
+  resolved "https://registry.yarnpkg.com/google-closure-compiler-linux-arm64/-/google-closure-compiler-linux-arm64-20261214.0.0.tgz#a07056645600ad533bf54ed7fe844093c6f65445"
+  integrity sha512-gX0zBWhxthmvbeaCU5voHoND3CFyedW/07g234owPA8BbE3WMykpndFsPOvQum2EEm2xoG+EblqkVY4+qu74Nw==
 
-google-closure-compiler-linux@^20261207.0.0:
-  version "20261207.0.0"
-  resolved "https://registry.yarnpkg.com/google-closure-compiler-linux/-/google-closure-compiler-linux-20261207.0.0.tgz#7ebb03ad671d12f4bfcdb233ab36dcefe8f93f95"
-  integrity sha512-LNbAc9XVir8ar/ek4L3eu1kWR1jb5dr2/ZTF3W0qKRXCqiqktsvq5L8qciLyjMEPf6wiPKRdmUlje8IiIKZpMw==
+google-closure-compiler-linux@^20261214.0.0:
+  version "20261214.0.0"
+  resolved "https://registry.yarnpkg.com/google-closure-compiler-linux/-/google-closure-compiler-linux-20261214.0.0.tgz#f58e132f7cd4fd2b1f8e44fc1c9431d7e0b81114"
+  integrity sha512-uZG/tsiJI1lQeoaC2XzGPVbikaZBSNFg/EBwTEoazJHqHO7m5wGyn7aA+6vo5qyfn8ovWFY/Jo8YiFGyzgHiZw==
 
-google-closure-compiler-macos@^20261207.0.0:
-  version "20261207.0.0"
-  resolved "https://registry.yarnpkg.com/google-closure-compiler-macos/-/google-closure-compiler-macos-20261207.0.0.tgz#61c49d9a2d6def8772cf635267d998b6bb781950"
-  integrity sha512-THtzTIzn3iEB5lUCLDU+635f1MM5qVfo5TEnVrVVuhXY4QJ4r3CNacxK86BWZZuz/LKCl7SM7PDM0u9obM9Dww==
+google-closure-compiler-macos@^20261214.0.0:
+  version "20261214.0.0"
+  resolved "https://registry.yarnpkg.com/google-closure-compiler-macos/-/google-closure-compiler-macos-20261214.0.0.tgz#407800e266ccbc24e89e9c1e6ff241ad1661173f"
+  integrity sha512-h7apNiGjbv/RWg0a7sWPuRg+wTuSMXxFaecEMG+a9VX5qBguJTt51jveORoz7bkwqGrE2+TpIfRFN07t1ByLWg==
 
-google-closure-compiler-windows@^20261207.0.0:
-  version "20261207.0.0"
-  resolved "https://registry.yarnpkg.com/google-closure-compiler-windows/-/google-closure-compiler-windows-20261207.0.0.tgz#ff821ce739c2a3216431192402d300acd94088b1"
-  integrity sha512-Z6yI+IORZGbZRnBH9ML02AInyH5D+fTeyqinD+XNhGc8aeBjO/jbHrlX1MZG2KUSBvXLBmK/Ym3zJ+dbi0lVAA==
+google-closure-compiler-windows@^20261214.0.0:
+  version "20261214.0.0"
+  resolved "https://registry.yarnpkg.com/google-closure-compiler-windows/-/google-closure-compiler-windows-20261214.0.0.tgz#73b4b7eb4a40571e85b2c5800e31388f1f441bac"
+  integrity sha512-cxxM9FeFJxUxFbsc3jrdTmChrsOy1uCm2FAgbDP2DcD75mJVQbZpmksUgeE1G1oxWTxD3FD28hQPsoSw65CuEA==
 
-google-closure-compiler@^20261207.0.0:
-  version "20261207.0.0"
-  resolved "https://registry.yarnpkg.com/google-closure-compiler/-/google-closure-compiler-20261207.0.0.tgz#c196b7700f2ca8194e458020e99c375632536b14"
-  integrity sha512-2QrBsEFCCa0U9FSEvdUyuaE1aXb4rCdenLudpjF/29+28UoxLqllbULChkNANx5jEKJeSDvVN+Y3phEreebXzQ==
+google-closure-compiler@^20261214.0.0:
+  version "20261214.0.0"
+  resolved "https://registry.yarnpkg.com/google-closure-compiler/-/google-closure-compiler-20261214.0.0.tgz#d66df0c921e6b1105aa72f102c16e5fa3720da46"
+  integrity sha512-9qf6EU7RVDCp7w+Y3udAMzSC811jqm7cY+X1fpKMB1NieictLwHdPizYRrmIirFHkRZlSiym2E+vf4O22vRZ+A==
   dependencies:
     chalk "^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0 <5.6.1 || ^5.6.2 >5.6.1"
-    google-closure-compiler-java "^20261207.0.0"
+    google-closure-compiler-java "^20261214.0.0"
     minimist "^1.0.0"
     vinyl "^3.0.1"
     vinyl-sourcemaps-apply "^0.2.0"
   optionalDependencies:
-    google-closure-compiler-linux "^20261207.0.0"
-    google-closure-compiler-linux-arm64 "^20261207.0.0"
-    google-closure-compiler-macos "^20261207.0.0"
-    google-closure-compiler-windows "^20261207.0.0"
+    google-closure-compiler-linux "^20261214.0.0"
+    google-closure-compiler-linux-arm64 "^20261214.0.0"
+    google-closure-compiler-macos "^20261214.0.0"
+    google-closure-compiler-windows "^20261214.0.0"
 
 gopd@^1.0.1:
   version "1.0.1"
