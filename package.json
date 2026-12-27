@@ -21,7 +21,7 @@
     "format:fix": "prettier --write ."
   },
   "dependencies": {
-    "@primer/octicons-react": "^19.43.1",
+    "@primer/octicons-react": "^19.44.0",
     "dompurify": "^3.5.2",
     "jsonwebtoken": "^9.0.3",
     "lit-html": "^3.3.3",
